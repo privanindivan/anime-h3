@@ -99,10 +99,6 @@ A nonempty existing clip must match its recorded backend, input fingerprint and 
 
 Use one writer per output directory. Model files on the remote host and changes to the server workflow are outside the local fingerprint. After a timeout, check the remote job before retrying. The client does not cancel outstanding jobs, reclaim rented machines or guarantee exactly-once billing.
 
-## About the author
-
-Built by **Josh Li**, a 4th-year BSIT student in the Philippines. **Open to AI video & backend roles**, remote friendly (internship / OJT welcome). Reach me on X [@JoshLi66](https://x.com/JoshLi66). More of my experiments: [anime-h3-lab](https://github.com/privanindivan/anime-h3-lab). Films: [YouTube @anene001](https://www.youtube.com/@anene001).
-
 ## Contributing
 
 A useful contribution starts with a tiny, rights-cleared reproducer. Add a failing test and show how the change handles both a valid plan and a blocked one. Keep keys, original media, model weights and generated results out of commits.
