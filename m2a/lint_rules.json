@@ -1,0 +1,24 @@
+{
+  "rules": [
+    {"id": "absent-character", "type": "absent_character_named", "level": "ERROR",
+     "why": "naming an off-screen character in a shot makes the model draw an extra person"},
+    {"id": "speaker-on-screen", "type": "speaker_on_screen", "level": "WARN",
+     "why": "a voice line for someone not in frame can spawn a new body; mark off-screen lines explicitly"},
+    {"id": "japanese-dialogue", "type": "dialogue_lang", "lang": "ja", "level": "ERROR"},
+    {"id": "subs-count", "type": "subs_match_dialogue", "level": "WARN"},
+    {"id": "character-refs", "type": "character_refs", "level": "ERROR"},
+    {"id": "max-refs", "type": "max_refs", "max": 9, "level": "ERROR"},
+    {"id": "shot-length", "type": "seconds_per_shot", "min": 2.0, "level": "WARN",
+     "why": "one emotion or action beat needs about 2-3 s to read"},
+    {"id": "part-length", "type": "duration_range", "min": 2, "max": 15, "level": "ERROR"},
+    {"id": "upside-down-face", "type": "forbid_regex", "level": "ERROR",
+     "pattern": "\\bupside[- ]down (face|close-?up)\\b",
+     "why": "inverted face close-ups render distorted"},
+    {"id": "slow-motion", "type": "forbid_regex", "level": "WARN",
+     "pattern": "\\bslow[- ]?motion\\b",
+     "why": "the model stretches the whole clip; do speed ramps in the edit instead"},
+    {"id": "teeth-in-mask", "type": "forbid_regex", "level": "WARN",
+     "pattern": "\\bmask(ed)?\\b[^.]*\\b(talks|speaks|says)\\b",
+     "why": "a rigid mask must not move when the character talks; say so explicitly"}
+  ]
+}

@@ -1,0 +1,8 @@
+integrated_multimodal_description: [Shot 1] 2D cel animation, crisp ink outlines, lively gestures and cloth that follows the wind. High wide view of a hilltop kite field in amber evening light. A white windmill turns at the right edge. The flyer with a black bob and a yellow raincoat plants her boots at screen left, facing right, a wooden reel in her left hand. A red diamond kite bucks in the gust. The reel spins free of her left hand and rolls downhill toward the windmill. The camera tilts down with the reel as it crosses the chalk stripe.
+
+[Shot 2] At 00:03.500, the camera cuts to an eye-level close-up of the catcher with copper curls and a blue scarf beside the windmill, facing left in amber evening light. The camera pushes in as his eyes snap down to the left. Alarm lifts his eyebrows and parts his lips. His blue scarf streams right. At 00:04.500 the catcher says in a startled voice <d>[English] The reel!</d>
+
+[Shot 3] At 00:06.000, the camera cuts to a low wide view along the slope in amber evening light. Beyond the chalk stripe the wooden reel rolls from the left foreground toward the catcher with copper curls and a blue scarf at screen right. He faces left, drops onto his left knee and reaches with his right hand. The camera races beside the reel until his right palm pins it against the grass. The frame jolts once on contact. The reel rests under his palm as the taut string hums against the white windmill silhouette.
+
+overall_soundscape: Wind in tall grass across all three shots. A wooden rattle, a clear startled voice, then a soft thump and the twang of string.
+non_diegetic_music: N/A

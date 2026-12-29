@@ -1,0 +1,8 @@
+{
+  "id": "station_cast_conflict",
+  "duration_s": 6,
+  "characters": {"kai": "grey coat", "ren": "red jacket"},
+  "on_screen": ["kai"],
+  "refs": ["refs/kai_sheet.png"],
+  "prompt": "[Shot 1] Kai checks the empty platform for Ren."
+}

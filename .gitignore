@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+out/
+*.part.mp4
+.env.*
+!.env.example
+.venv/
+*.egg-info/
+build/
+dist/
+examples/refs/
+*.safetensors
+ledger.jsonl
+*.mp4
+!assets/*.mp4

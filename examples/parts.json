@@ -1,0 +1,22 @@
+[
+  {
+    "id": "demo_p001",
+    "duration_s": 6,
+    "characters": {"kai": "tall young man, short black hair, grey hooded coat, brown satchel"},
+    "on_screen": ["kai"],
+    "refs": ["refs/kai_sheet.png", "refs/station_plate.png"],
+    "prompt": "[Shot 1] Wide shot, empty night train platform, rain, Kai walks in from the left. [Shot 2] Medium shot, Kai stops under a flickering light and looks up at the timetable.",
+    "dialogue": [{"speaker": "kai", "lang": "ja", "text": "最終電車、もう出たのか。"}],
+    "subs_en": ["The last train already left?"]
+  },
+  {
+    "id": "demo_p002",
+    "duration_s": 6,
+    "characters": {"kai": "tall young man, short black hair, grey hooded coat, brown satchel"},
+    "on_screen": ["kai"],
+    "refs": ["refs/kai_sheet.png", "refs/station_plate.png"],
+    "prompt": "[Shot 1] Close-up, Kai sighs and pulls his hood up. [Shot 2] Wide shot, he sits on the bench as the rain gets heavier.",
+    "dialogue": [{"speaker": "kai", "lang": "ja", "text": "朝まで待つしかないな。"}],
+    "subs_en": ["Guess I wait until morning."]
+  }
+]

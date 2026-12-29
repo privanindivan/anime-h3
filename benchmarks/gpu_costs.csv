@@ -1,0 +1,5 @@
+gpu,renders,passed_tech_check,render_s,raw_output_s,usable_output_s,render_s_per_output_s
+RTX 4090 (24 GB),6,5,1572,53.666,40.499,29.29
+RTX A5000 (24 GB),21,18,8191,187.833,155.333,43.61
+RTX 3090 (24 GB),118,109,43876,947.54,862.665,46.31
+RTX PRO 4000 (24 GB),1,1,436,10.125,10.125,43.06
