@@ -8,7 +8,7 @@ Genre-agnostic: the pipeline does not restrict content; this repo ships SFW exam
 
 ![Saitama catches Flashy Flash's sword, then they sprint side by side: fan-made One-Punch Man scene rendered with MiniMax H3](assets/demo.gif)
 
-*From "Saitama meets Flashy Flash" ([56K views on YouTube](https://youtu.be/aiTF0XPBsDA)), rendered with the open MiniMax H3 model, native Japanese audio and English subtitles. Fan-made, non-commercial; One-Punch Man © ONE / Yusuke Murata / Shueisha. [Clip with audio](assets/demo.mp4).*
+*From "Saitama meets Flashy Flash" ([watch on YouTube](https://youtu.be/aiTF0XPBsDA)), rendered with the open MiniMax H3 model, native Japanese audio and English subtitles. Fan-made, non-commercial; One-Punch Man © ONE / Yusuke Murata / Shueisha. [Clip with audio](assets/demo.mp4).*
 
 [Product case study](CASE_STUDY.md) · [Benchmark data](benchmarks/gpu_costs.csv) · [Cost methodology](COSTS.md) · [Example shot plan](examples/parts.json)
 
