@@ -41,9 +41,9 @@ The [ten editable rules](m2a/lint_rules.json) also check speaker presence, langu
 
 ## Style LoRA used in the latest clips
 
-The newest fan clips (Tokyo Ghoul season 2 fights, The Promised Neverland pilots) add the community **Teruaki** anime style LoRA on top of MiniMax H3 text-to-video at strength 1.0. Earlier One-Punch Man episodes use plain H3 Ref2V with character sheets and no style LoRA. The LoRA is not bundled here; get it from its author's page and check its licence. Examples of both setups are in [anime-h3-lab](https://github.com/privanindivan/anime-h3-lab).
+The newest fan clips (Tokyo Ghoul season 2 fights, The Promised Neverland season 2 PV) add the community **Teruaki** anime style LoRA on top of MiniMax H3 text-to-video at strength 1.0. Earlier One-Punch Man episodes use plain H3 Ref2V with character sheets and no style LoRA. The LoRA is not bundled here; get it from its author's page and check its licence. Examples of both setups are in [anime-h3-lab](https://github.com/privanindivan/anime-h3-lab).
 
-Precision: H3 was tested in several quantized builds (INT8, FP4 W4A8 and others). From experience INT8 is the recommended default; the Heroes vs Nyan episode was the FP4 W4A8 build.
+Precision: H3 was tested in several quantized builds (INT8, FP4 W4A8 and others). From experience INT8 is the recommended default, and the demo video uses INT8 renders.
 
 ## Guides
 
